@@ -1,0 +1,27 @@
+{
+  "participants": 2,
+  "sessions_planned": 3,
+  "children_involved": true,
+  "topics": [
+    {
+      "name": "Weekly schedule with the children",
+      "priority": 5,
+      "agreement": 40
+    },
+    {
+      "name": "Holidays and birthdays",
+      "priority": 4,
+      "agreement": 70
+    },
+    {
+      "name": "Shared expenses",
+      "priority": 3,
+      "agreement": 55
+    },
+    {
+      "name": "School choices",
+      "priority": 2,
+      "agreement": 85
+    }
+  ]
+}
